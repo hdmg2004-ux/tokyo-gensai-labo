@@ -27,8 +27,8 @@ GitHub Pages（Branch: `main` / Folder: `/docs`）。`main` に push すると�
 
 | ツール | 現行版 | リポジトリ | 入手先 |
 |---|---|---|---|
-| 発災時行動判断支援ツール | v2.3 | [hdmg2004-ux/bcp-disaster](https://github.com/hdmg2004-ux/bcp-disaster) | Web版 https://bcp-disaster.vercel.app/ ／ Releases（`bcp_disaster.html`・`guide_bcp_disaster.pdf`） |
-| 病院医療継続 活動ツール | β v11.1 | [hdmg2004-ux/bcp-disaster-med](https://github.com/hdmg2004-ux/bcp-disaster-med) | Releases（`bcp_disaster_med.html`・`guide_bcp_disaster_med.pdf`） |
+| 発災時行動判断支援ツール | v2.4 | [hdmg2004-ux/bcp-disaster](https://github.com/hdmg2004-ux/bcp-disaster) | Web版 https://bcp-disaster.vercel.app/ ／ Releases（`bcp_disaster.html`・`guide_bcp_disaster.pdf`） |
+| 病院医療継続 活動ツール | β v11.3 | [hdmg2004-ux/bcp-disaster-med](https://github.com/hdmg2004-ux/bcp-disaster-med) | Releases（`bcp_disaster_med.html`・`guide_bcp_disaster_med.pdf`） |
 
 新しい版を Release したときにポータル側で直すのは、`docs/index.html` のカードにある版表記（`app-version`）だけです。リンクは latest を指すので変更不要です（Asset 名を変えた場合は除く）。
 
